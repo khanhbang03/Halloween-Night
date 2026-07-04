@@ -1,5 +1,7 @@
 # Halloween-Night
 Đêm Halloween cùng Phạm Hoàng Hải, Nguyễn Tuấn Thanh, Trần Hoàng Nam, Hoàng Thái Sơn, Nam Per, Lê Ngọc Bảo, Đinh Thị Phương Anh và Trương Ngọc Ánh Schannel, Cattia
+<img width="1024" height="1536" alt="Đêm Halloween ma quái sống động" src="https://github.com/user-attachments/assets/852d1fc5-3291-4b2b-bc5e-a3bcc9df2f63" />
+
 # 🎃 Đêm Halloween Kỳ Lạ Nhất Trong Lịch Sử
 
 31 tháng 10, đúng 23:59.
